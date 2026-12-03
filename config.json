@@ -1,0 +1,19 @@
+{
+  "symbol": "BTCUSD",
+  "timeframe": "1m",
+  "confidence_threshold": 60,
+  "data_source": "auto",
+  "scan_all_assets": true,
+  "price_offsets": {
+    "XAUUSD": 0.55,
+    "EURUSD": 0.0,
+    "GBPUSD": -5e-06,
+    "BTCUSD": -28.88
+  },
+  "sound_enabled": true,
+  "voice_enabled": true,
+  "telegram_enabled": false,
+  "telegram_token": "9034543261:AAEu_zK7yyoBccdHG64iRceuSFI_bOC7YGE",
+  "telegram_chat_id": "9034543261",
+  "martingale_enabled": true
+}

@@ -1,0 +1,103 @@
+{
+  "recent_signals": [
+    {
+      "id": 1796307306237,
+      "symbol": "EURUSD",
+      "timeframe": "1m",
+      "direction": "PUT",
+      "confidence": 60,
+      "entry_price": 1.08116,
+      "decimals": 5,
+      "timestamp": "2026-12-03 14:15:06",
+      "start_time": 1796307306.2378137,
+      "expiry_time": 1796307366.2378137,
+      "duration_seconds": 60,
+      "reasons": [
+        "Downtrend EMA 8<21<50 (ADX 59.6)",
+        "Bearish pullback rejection below EMA 8",
+        "Healthy bearish RSI (39.0)"
+      ],
+      "status": "COMPLETED",
+      "seconds_remaining": 2,
+      "exit_price": 1.0812,
+      "result": "LOSS"
+    },
+    {
+      "id": 1796307265081,
+      "symbol": "GBPUSD",
+      "timeframe": "1m",
+      "direction": "PUT",
+      "confidence": 65,
+      "entry_price": 1.29644,
+      "decimals": 5,
+      "timestamp": "2026-12-03 14:14:25",
+      "start_time": 1796307265.0811121,
+      "expiry_time": 1796307325.0811121,
+      "duration_seconds": 60,
+      "reasons": [
+        "Downtrend EMA 8<21<50 (ADX 16.1)",
+        "Strong bearish candle close",
+        "Healthy bearish RSI (35.1)",
+        "Stochastic bearish alignment",
+        "MACD momentum accelerating DOWN"
+      ],
+      "status": "COMPLETED",
+      "seconds_remaining": 0,
+      "exit_price": 1.29649,
+      "result": "LOSS"
+    },
+    {
+      "id": 1793894156931,
+      "symbol": "XAUUSD",
+      "timeframe": "1m",
+      "direction": "CALL",
+      "confidence": 65,
+      "entry_price": 4071.74,
+      "decimals": 2,
+      "timestamp": "2026-11-05 15:55:56",
+      "start_time": 1793894156.931232,
+      "expiry_time": 1793894216.931232,
+      "duration_seconds": 60,
+      "reasons": [
+        "Strong Bearish EMA alignment (9 < 21 < 50)",
+        "RSI extreme oversold (26.7) - Reversal BUY",
+        "Stochastic Golden Cross in oversold (17.1)",
+        "Price touching/below Lower Bollinger Band (Bounce expected)",
+        "MACD line below signal & histogram accelerating DOWN",
+        "Bullish Pinbar / Hammer rejection candle"
+      ],
+      "status": "COMPLETED",
+      "seconds_remaining": 0,
+      "exit_price": 4079.61,
+      "result": "WIN"
+    },
+    {
+      "id": 1793598122347,
+      "symbol": "EURUSD",
+      "timeframe": "1m",
+      "direction": "CALL",
+      "confidence": 62,
+      "entry_price": 1.1195,
+      "decimals": 5,
+      "timestamp": "2026-11-02 05:42:02",
+      "start_time": 1793598122.347819,
+      "expiry_time": 1793598182.347819,
+      "duration_seconds": 60,
+      "reasons": [
+        "Strong Bullish EMA alignment (9 > 21 > 50)",
+        "RSI bullish momentum (55.2)",
+        "Price touching/below Lower Bollinger Band (Bounce expected)"
+      ],
+      "status": "COMPLETED",
+      "seconds_remaining": 0,
+      "exit_price": 1.1194,
+      "result": "LOSS"
+    }
+  ],
+  "stats": {
+    "total_trades": 4,
+    "wins": 1,
+    "losses": 3,
+    "winrate": 25.0
+  }
+}
